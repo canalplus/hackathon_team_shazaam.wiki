@@ -1,6 +1,10 @@
 Welcome to the hackathon_team_shazaam wiki!
 
+h1. installation
 
-script php:
+Lancement du serveur (port 3001):
 
-% php -f IdentifyProtocolV1.php snippet.mp3
+```sh
+% cd hackathon_team_shazaam/server
+% npm start
+```
