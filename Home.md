@@ -1,6 +1,6 @@
 Welcome to the hackathon_team_shazaam wiki!
 
-h1. installation
+# installation
 
 Lancement du serveur (port 3001):
 
